@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8" />
     <script>
         // Restore clean URLs after GitHub Pages 404 → /?/path redirect (see public/404.html).
         (function (l) {
@@ -19,7 +20,32 @@
             }
         }(window.location));
     </script>
-    <meta charset="UTF-8" />
+    <!-- Google Consent Mode v2 defaults — must run before GTM. Analytics stays denied until the
+         visitor accepts in the cookie banner (src/components/CookieConsent.tsx); ads are never used. -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        (function () {
+            var stored = null;
+            try { stored = window.localStorage.getItem('hai7_analytics_consent'); } catch (e) { }
+            gtag('consent', 'default', {
+                ad_storage: 'denied',
+                ad_user_data: 'denied',
+                ad_personalization: 'denied',
+                analytics_storage: stored === 'granted' ? 'granted' : 'denied',
+                functionality_storage: 'granted',
+                security_storage: 'granted',
+                wait_for_update: 500
+            });
+        }());
+    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-P9HJJHNJ');</script>
+    <!-- End Google Tag Manager -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -109,10 +135,14 @@
     {"@context":"https://schema.org","@type":"Person","@id":"https://hai7.ai/#author","name":"Rian Hussain","jobTitle":"Founder and AI Engineer","description":"Founder of HAI7. Builds heuristic AI systems, enterprise LLM agents, RAG platforms, and production POCs delivered in focused 7-day sprints.","knowsAbout":["Enterprise artificial intelligence","Large language models","Retrieval-augmented generation","Cloud-native software delivery"],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"Professional experience","name":"Enterprise AI engineering and LLM agent delivery"},{"@type":"EducationalOccupationalCredential","credentialCategory":"Professional experience","name":"Secure cloud integration (Azure, AWS, Google Cloud)"}],"worksFor":{"@id":"https://hai7.ai/#organization"},"sameAs":"https://www.linkedin.com/in/rian-hussain-576a62287/"}
     </script>
   
-  <link rel="stylesheet" href="/assets/style-mUUsDN5R.css">
+  <link rel="stylesheet" href="/assets/style-G9dsiLbS.css">
 </head>
 
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9HJJHNJ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <!-- In HTML for crawlers / no-JS; not shown when the app loads (see .hai7-seo-crawl-only) -->
     <div class="hai7-seo-crawl-only">
         <nav id="site-policy-nav" aria-label="Site policies and contact">
@@ -163,7 +193,7 @@
     </noscript>
 
     <div id="app"></div>
-  <script defer src="/assets/app-CM3PF7rM.js"></script>
+  <script defer src="/assets/app-Cxi-M88h.js"></script>
 </body>
 
 </html>
