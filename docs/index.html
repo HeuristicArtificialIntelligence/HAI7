@@ -20,24 +20,19 @@
             }
         }(window.location));
     </script>
-    <!-- Google Consent Mode v2 defaults — must run before GTM. Analytics stays denied until the
-         visitor accepts in the cookie banner (src/components/CookieConsent.tsx); ads are never used. -->
+    <!-- Google Consent Mode v2 defaults — must run before GTM. Analytics is on for every visitor
+         (no consent banner); advertising storage is never used. -->
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
-        (function () {
-            var stored = null;
-            try { stored = window.localStorage.getItem('hai7_analytics_consent'); } catch (e) { }
-            gtag('consent', 'default', {
-                ad_storage: 'denied',
-                ad_user_data: 'denied',
-                ad_personalization: 'denied',
-                analytics_storage: stored === 'granted' ? 'granted' : 'denied',
-                functionality_storage: 'granted',
-                security_storage: 'granted',
-                wait_for_update: 500
-            });
-        }());
+        gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            analytics_storage: 'granted',
+            functionality_storage: 'granted',
+            security_storage: 'granted'
+        });
     </script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -135,7 +130,7 @@
     {"@context":"https://schema.org","@type":"Person","@id":"https://hai7.ai/#author","name":"Rian Hussain","jobTitle":"Founder and AI Engineer","description":"Founder of HAI7. Builds heuristic AI systems, enterprise LLM agents, RAG platforms, and production POCs delivered in focused 7-day sprints.","knowsAbout":["Enterprise artificial intelligence","Large language models","Retrieval-augmented generation","Cloud-native software delivery"],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"Professional experience","name":"Enterprise AI engineering and LLM agent delivery"},{"@type":"EducationalOccupationalCredential","credentialCategory":"Professional experience","name":"Secure cloud integration (Azure, AWS, Google Cloud)"}],"worksFor":{"@id":"https://hai7.ai/#organization"},"sameAs":"https://www.linkedin.com/in/rian-hussain-576a62287/"}
     </script>
   
-  <link rel="stylesheet" href="/assets/style-G9dsiLbS.css">
+  <link rel="stylesheet" href="/assets/style-mUUsDN5R.css">
 </head>
 
 <body>
@@ -193,7 +188,7 @@
     </noscript>
 
     <div id="app"></div>
-  <script defer src="/assets/app-Cxi-M88h.js"></script>
+  <script defer src="/assets/app-DzIBF5UV.js"></script>
 </body>
 
 </html>
