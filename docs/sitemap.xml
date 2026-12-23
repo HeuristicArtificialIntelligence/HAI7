@@ -31,8 +31,14 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://hai7.ai/revenue/2024-2025</loc>
-    <lastmod>2026-11-05</lastmod>
+    <loc>https://hai7.ai/annual-return/2025-26</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://hai7.ai/annual-return/2024-25</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.35</priority>
   </url>
